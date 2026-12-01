@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T06:06:17Z",
+  "generated_at": "2026-12-01T00:59:31Z",
   "items": [
     {
       "source": "a16z News",
@@ -20,10 +20,10 @@
     {
       "source": "VC News Daily",
       "type": "website",
-      "title": "Nodal Networks Inks $11.3M Seed Round",
-      "published_at": "25 Nov 2026 15:03:47 CDT",
-      "link": "https://vcnewsdaily.com/nodal-networks/venture-capital-funding/plfqmjhwzx",
-      "summary": "LOS ANGELES, CA, Nodal Networks, which builds AI decision intelligence for the world's container terminals, has announced $11.3 million in seed funding."
+      "title": "Maple Collects $5.3M Seed Funding",
+      "published_at": "30 Nov 2026 14:30:53 CDT",
+      "link": "https://vcnewsdaily.com/maple/venture-capital-funding/rbxgysfkwf",
+      "summary": "AUSTIN, TX, Maple, a startup that sells private AI tools, closed an oversubscribed $5.3 million seed round."
     },
     {
       "source": "YC Launches",
@@ -36,16 +36,16 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "Pulldog",
-      "published_at": "2026-11-28T03:14:43-08:00",
-      "link": "https://www.producthunt.com/products/pulldog",
-      "summary": "All your PRs. In your pocket. Discussion | Link"
+      "title": "nullfar",
+      "published_at": "2026-11-29T11:52:08-08:00",
+      "link": "https://www.producthunt.com/products/nullfar",
+      "summary": "Browser video calls over encrypted WebRTC with 0 setup Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
       "type": "website",
       "title": "Partnering With Nuvacore: The CPU for the AI Era",
-      "published_at": "Sun, 29 Nov 2026 00:00:00 -0000",
+      "published_at": "Mon, 30 Nov 2026 00:00:00 -0000",
       "link": "https://www.sequoiacap.com/article/partnering-with-nuvacore-the-cpu-for-the-ai-era",
       "summary": "Gerard, John and Ram are rebuilding sequential compute for the age of AI agents."
     },
