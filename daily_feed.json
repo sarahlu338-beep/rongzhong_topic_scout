@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T07:29:33Z",
+  "generated_at": "2026-12-04T20:17:12Z",
   "items": [
     {
       "source": "a16z News",
       "type": "website",
-      "title": "Infinite Hands: Healthcare’s Robotics Moment",
-      "published_at": "Thu, 03 Dec 2026 18:30:55 GMT",
-      "link": "https://www.a16z.news/p/infinite-hands-healthcares-robotics",
-      "summary": "There is no substitute for the person who Knows What To Do"
+      "title": "Charts of the Week: Situation Monitoring Is So Back",
+      "published_at": "Fri, 04 Dec 2026 15:02:00 GMT",
+      "link": "https://www.a16z.news/p/charts-of-the-week-situation-monitoring",
+      "summary": "Midterms (And Data Centers) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming (and Ads); Did A New Game Drop? I Hadn’t Hea"
     },
     {
       "source": "TechCrunch Startups",
@@ -20,10 +20,10 @@
     {
       "source": "VC News Daily",
       "type": "website",
-      "title": "Aevius Raises $22M Financing Round",
-      "published_at": "03 Dec 2026 14:57:55 CDT",
-      "link": "https://vcnewsdaily.com/aevius/venture-capital-funding/rrmyhdbrxr",
-      "summary": "BOSTON, MA, Aevius, the clinical intelligence company making medicine computable, has announced $22 million in funding led by Insight Partners."
+      "title": "BostonGene Nets $90M Series B-2",
+      "published_at": "04 Dec 2026 13:30:56 CDT",
+      "link": "https://vcnewsdaily.com/bostongene/venture-capital-funding/zbhydypfpq",
+      "summary": "WALTHAM, MA, BostonGene, a developer of an AI model for tumor and immune biology, has raised a $90 million Series B-2 financing led by GKCC."
     },
     {
       "source": "YC Launches",
@@ -36,18 +36,18 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "hiCreator",
-      "published_at": "2026-11-23T00:40:08-08:00",
-      "link": "https://www.producthunt.com/products/hicreator",
-      "summary": "Turn a product link into a signed influencer campaign Discussion | Link"
+      "title": "Pictory",
+      "published_at": "2026-11-27T09:12:04-08:00",
+      "link": "https://www.producthunt.com/products/pictory",
+      "summary": "Make complete videos in Pictory, Claude, or ChatGPT Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
       "type": "website",
-      "title": "Partnering with Ora: The Agentic Web",
-      "published_at": "Wed, 02 Dec 2026 00:00:00 -0000",
-      "link": "https://www.sequoiacap.com/article/partnering-with-ora-the-agentic-web",
-      "summary": "Assaf and Liad have a history of being both early and right. As they’ve grown Ora from an idea into a company, we’ve seen up close what sets them apart."
+      "title": "Partnering with Isomorphic Labs: Drug Discovery Is an AI Problem",
+      "published_at": "Fri, 04 Dec 2026 00:00:00 -0000",
+      "link": "https://www.sequoiacap.com/article/partnering-with-isomorphic-labs-drug-discovery-is-an-ai-problem",
+      "summary": "Demis Hassabis, Max Jaderberg and their team are on a mission to improve human health by solving disease with AI."
     },
     {
       "source": "界面新闻-财经",
@@ -76,10 +76,10 @@
     {
       "source": "IT桔子",
       "type": "website",
-      "title": "IT桔子",
+      "title": "IT桔子 | 泛互联网创业投资项目信息数据库及商业信息服务商",
       "published_at": "",
       "link": "https://www.itjuzi.com/",
-      "summary": "WEBPAGE_ERROR: HTTP Error 412: Precondition Failed"
+      "summary": ""
     }
   ]
 }
