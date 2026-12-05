@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:58:21Z",
+  "generated_at": "2026-12-05T15:25:11Z",
   "items": [
     {
       "source": "a16z News",
@@ -36,10 +36,10 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "Stuck Hunt",
-      "published_at": "2026-12-03T05:57:19-08:00",
-      "link": "https://www.producthunt.com/products/stuck-hunt",
-      "summary": "Rex session cleanup game Discussion | Link"
+      "title": "Automono",
+      "published_at": "2026-11-18T12:56:21-08:00",
+      "link": "https://www.producthunt.com/products/automono",
+      "summary": "A black & white print of every iPhone photo, automatically Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
@@ -76,10 +76,10 @@
     {
       "source": "IT桔子",
       "type": "website",
-      "title": "IT桔子 | 泛互联网创业投资项目信息数据库及商业信息服务商",
+      "title": "IT桔子",
       "published_at": "",
       "link": "https://www.itjuzi.com/",
-      "summary": ""
+      "summary": "WEBPAGE_ERROR: HTTP Error 412: Precondition Failed"
     }
   ]
 }
