@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:54:11Z",
+  "generated_at": "2026-12-07T06:09:28Z",
   "items": [
     {
       "source": "a16z News",
@@ -36,10 +36,10 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "Qwen4-35B-A3B",
-      "published_at": "2026-12-03T20:34:02-08:00",
-      "link": "https://www.producthunt.com/products/qwen3",
-      "summary": "The first open-weight Qwen4 model built for local setups Discussion | Link"
+      "title": "Mira",
+      "published_at": "2026-11-18T01:34:41-08:00",
+      "link": "https://www.producthunt.com/products/mirasim",
+      "summary": "The agent workspace for builders who can't stop shipping Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
@@ -52,10 +52,10 @@
     {
       "source": "界面新闻-财经",
       "type": "website",
-      "title": "界面新闻-财经",
+      "title": "财经_界面新闻",
       "published_at": "",
       "link": "https://www.jiemian.com/lists/800.html",
-      "summary": "WEBPAGE_ERROR: HTTP Error 403: Forbidden"
+      "summary": "width=device-width, initial-scale=1.0\" name=\"viewport\"> <meta content="
     },
     {
       "source": "科创板日报-头条",
