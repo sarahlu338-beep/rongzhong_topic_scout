@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:13:29Z",
+  "generated_at": "2026-12-24T22:28:44Z",
   "items": [
     {
       "source": "a16z News",
@@ -36,10 +36,10 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "n8n Werk",
-      "published_at": "2026-12-23T10:21:45-08:00",
-      "link": "https://www.producthunt.com/products/n8n-io",
-      "summary": "Run coding agents and bots in one open-source workspace Discussion | Link"
+      "title": "git.gp",
+      "published_at": "2026-12-21T10:15:49-08:00",
+      "link": "https://www.producthunt.com/products/git-gp",
+      "summary": "Turn your GitHub commits into a racing game Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
@@ -52,10 +52,10 @@
     {
       "source": "界面新闻-财经",
       "type": "website",
-      "title": "财经_界面新闻",
+      "title": "界面新闻-财经",
       "published_at": "",
       "link": "https://www.jiemian.com/lists/800.html",
-      "summary": "width=device-width, initial-scale=1.0\" name=\"viewport\"> <meta content="
+      "summary": "WEBPAGE_ERROR: HTTP Error 403: Forbidden"
     },
     {
       "source": "科创板日报-头条",
