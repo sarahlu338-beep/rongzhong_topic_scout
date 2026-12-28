@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:52:27Z",
+  "generated_at": "2026-12-28T04:45:19Z",
   "items": [
     {
       "source": "a16z News",
@@ -36,10 +36,10 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "Hy4.1-flash",
-      "published_at": "2026-12-23T21:17:01-08:00",
-      "link": "https://www.producthunt.com/products/hunyuan-a13b",
-      "summary": "Tencent's cost-efficient 220B model, 1M context, with vision Discussion | Link"
+      "title": "Blood Browser",
+      "published_at": "2026-12-26T20:13:34-08:00",
+      "link": "https://www.producthunt.com/products/blood-browser",
+      "summary": "A 26 MB headless browser written from scratch in Blood Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
@@ -52,10 +52,10 @@
     {
       "source": "界面新闻-财经",
       "type": "website",
-      "title": "财经_界面新闻",
+      "title": "界面新闻-财经",
       "published_at": "",
       "link": "https://www.jiemian.com/lists/800.html",
-      "summary": "width=device-width, initial-scale=1.0\" name=\"viewport\"> <meta content="
+      "summary": "WEBPAGE_ERROR: HTTP Error 403: Forbidden"
     },
     {
       "source": "科创板日报-头条",
