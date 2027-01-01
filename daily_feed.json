@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:20:04Z",
+  "generated_at": "2027-01-01T14:29:15Z",
   "items": [
     {
       "source": "a16z News",
@@ -36,10 +36,10 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "Stem Fission by Meta",
-      "published_at": "2026-12-30T04:14:35-08:00",
-      "link": "https://www.producthunt.com/products/meta",
-      "summary": "Split any song into vocals, drums, bass and the rest Discussion | Link"
+      "title": "Sturdy",
+      "published_at": "2026-12-29T07:30:03-08:00",
+      "link": "https://www.producthunt.com/products/sturdy-2",
+      "summary": "n8n alternative that doesn't crash in production Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
